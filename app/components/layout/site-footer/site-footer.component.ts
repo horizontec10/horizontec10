@@ -1,5 +1,5 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
-import { BrandLogoComponent } from '../../ui/brand-logo/brand-logo.component';
+import { BrandLogoComponent } from '@/components/ui/brand-logo/brand-logo.component';
 
 @Component({
   selector: 'hzt-site-footer',

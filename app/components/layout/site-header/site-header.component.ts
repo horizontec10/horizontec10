@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
-import { ThemeToggleComponent } from '../../../features/theme/theme-toggle/theme-toggle.component';
-import { BrandLogoComponent } from '../../ui/brand-logo/brand-logo.component';
+import { ThemeToggleComponent } from '@/features/theme/theme-toggle/theme-toggle.component';
+import { BrandLogoComponent } from '@/components/ui/brand-logo/brand-logo.component';
 
 @Component({
   selector: 'hzt-site-header',

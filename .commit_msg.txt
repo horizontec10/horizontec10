@@ -1,0 +1,6 @@
+feat: reformula o design visual da página inicial
+
+Consolida as seções principais no componente Home e atualiza a identidade
+visual com ilustração vetorial, títulos editoriais e interações responsivas.
+Adiciona um questionário preenchível para orientar futuras decisões de design
+e configura o alias de importação @/.

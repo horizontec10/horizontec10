@@ -1,9 +1,221 @@
 <hzt-site-header />
 
 <main>
-  <hzt-hero-section />
-  <hzt-company-section />
-  <hzt-solaris-section />
+  <section class="hero" id="inicio" aria-labelledby="hero-title">
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="hero__eyebrow"><span></span> Tecnologia que abre caminhos</p>
+        <h1 id="hero-title">Leve seu talento a <span>novos horizontes.</span></h1>
+        <p class="hero__description">
+          A Horizontec cria soluções digitais para conectar pessoas a novas oportunidades. Com o
+          Solaris, cada passo da sua jornada profissional fica mais claro e personalizado.
+        </p>
+
+        <div class="hero__actions">
+          <hzt-button href="#solaris">Conheça o Solaris</hzt-button>
+          <a class="hero__secondary-link" href="#empresa">
+            Descubra a Horizontec
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero__note">
+          <span class="hero__note-mark" aria-hidden="true">
+            <img src="/assets/horizontec-icon.svg" alt="" width="20" height="20" />
+          </span>
+          <span>Mais clareza para escolher seu próximo passo.</span>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-art__glow"></div>
+        <div class="hero-art__orbit hero-art__orbit--one"></div>
+        <div class="hero-art__orbit hero-art__orbit--two"></div>
+        <svg class="hero-art__illustration" viewBox="0 0 680 600" fill="none">
+          <defs>
+            <radialGradient id="hero-art-glow-gradient" cx="0" cy="0" r="1" gradientTransform="matrix(0 260 -290 0 348 270)" gradientUnits="userSpaceOnUse">
+              <stop stop-color="var(--color-brand-blue)" stop-opacity=".15" />
+              <stop offset="1" stop-color="var(--color-brand-blue)" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="hero-art-sun-gradient" x1="383" x2="531" y1="96" y2="245" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#FFB957" />
+              <stop offset="1" stop-color="var(--color-brand-orange)" />
+            </linearGradient>
+            <linearGradient id="hero-art-hill-gradient" x1="118" x2="579" y1="427" y2="592" gradientUnits="userSpaceOnUse">
+              <stop stop-color="var(--color-brand-blue-hover)" />
+              <stop offset="1" stop-color="var(--color-brand-blue)" />
+            </linearGradient>
+          </defs>
+
+          <ellipse cx="350" cy="300" fill="url(#hero-art-glow-gradient)" rx="290" ry="260" />
+          <circle class="hero-art__sun" cx="456" cy="173" r="88" fill="url(#hero-art-sun-gradient)" />
+          <path d="M85 306C177 94 461 44 592 218" stroke="var(--color-brand-blue)" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="4 9" />
+          <path d="M67 430C132 360 221 353 301 405C377 455 463 444 616 367V600H67V430Z" fill="color-mix(in srgb, var(--color-brand-blue) 22%, var(--color-background))" />
+          <path d="M68 480C160 390 249 404 325 456C403 510 504 479 615 418V600H68V480Z" fill="url(#hero-art-hill-gradient)" />
+          <path d="M321 600C338 537 362 476 397 431C422 399 433 363 428 333" stroke="var(--color-on-brand)" stroke-opacity=".72" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 11" />
+
+          <g class="hero-art__traveler">
+            <path d="M396 379 382 427 365 461M411 388 429 425 451 448" stroke="var(--color-text-primary)" stroke-width="15" stroke-linecap="round" />
+            <path d="M386 343C394 335 411 334 420 343L434 385C419 401 392 399 377 386L386 343Z" fill="var(--color-brand-blue)" />
+            <path d="M386 351 369 377M420 351 438 374" stroke="var(--color-brand-blue)" stroke-width="12" stroke-linecap="round" />
+            <circle cx="403" cy="318" r="22" fill="#F1B989" />
+            <path d="M381 317C382 295 398 286 415 294C425 299 429 308 426 321C418 311 405 306 390 309L381 317Z" fill="var(--color-text-primary)" />
+            <path d="M381 364 397 378 414 365 424 386C411 399 391 400 377 386L381 364Z" fill="var(--color-brand-orange)" />
+          </g>
+
+          <circle cx="194" cy="229" r="5" fill="var(--color-brand-orange)" />
+          <path d="M223 193 227 202 236 206 227 210 223 219 219 210 210 206 219 202 223 193Z" fill="var(--color-brand-orange)" />
+          <circle cx="543" cy="302" r="4" fill="var(--color-brand-blue)" />
+        </svg>
+
+        <div class="hero-art__badge hero-art__badge--top">
+          <span class="hero-art__badge-icon">✦</span>
+          <span>Um caminho<br />com a sua cara</span>
+        </div>
+        <div class="hero-art__badge hero-art__badge--bottom">
+          <span class="hero-art__badge-dot"></span>
+          <span>Seu próximo passo<br />começa agora</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__bottom-line" aria-hidden="true">
+      <span>HORIZONTEC</span><span>UM NOVO HORIZONTE COMEÇA COM UM PASSO</span>
+    </div>
+  </section>
+
+  <section class="company" id="empresa" aria-labelledby="company-title">
+    <div class="company__inner">
+      <div class="company__intro">
+        <hzt-section-title
+          headingId="company-title"
+          eyebrow="Quem somos"
+          title="Acreditamos que todo talento merece um novo horizonte."
+          description="A Horizontec desenvolve soluções digitais para tornar jornadas profissionais mais claras, personalizadas e cheias de possibilidades."
+        />
+        <p class="company__supporting-copy">
+          Nosso trabalho começa entendendo o que cada pessoa precisa para seguir em frente — e usa a
+          tecnologia para transformar esse caminho em algo mais acessível.
+        </p>
+      </div>
+
+      <div class="company__values" aria-label="O que orienta nosso trabalho">
+        <article class="company-card">
+          <span class="company-card__icon company-card__icon--blue" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M4 18.5h16M6.5 15l3.4-4.1 3 2.4 5.1-6.3M15 7h3v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <h3>Clareza para avançar</h3>
+          <p>Experiências que ajudam a organizar ideias e enxergar possibilidades com mais confiança.</p>
+        </article>
+
+        <article class="company-card company-card--raised">
+          <span class="company-card__icon company-card__icon--orange" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 3.2v2.2m0 13.2v2.2m8.8-8.8h-2.2M5.4 12H3.2m15.02-6.22-1.56 1.56M7.34 16.66l-1.56 1.56m12.44 0-1.56-1.56M7.34 7.34 5.78 5.78M16.2 12a4.2 4.2 0 1 1-8.4 0 4.2 4.2 0 0 1 8.4 0Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+            </svg>
+          </span>
+          <h3>Tecnologia com propósito</h3>
+          <p>Produtos digitais pensados para necessidades reais e para o próximo passo de cada pessoa.</p>
+        </article>
+
+        <article class="company-card">
+          <span class="company-card__icon company-card__icon--blue" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M5 19V5m0 14h14M8 15.5l3-3 2.4 1.8 4.6-5.8M15.5 8.5H18v2.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <h3>Jornadas personalizadas</h3>
+          <p>Cada trajetória é diferente. Nossas soluções ajudam a construir caminhos que fazem sentido.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="solaris" id="solaris" aria-labelledby="solaris-section-title">
+    <div class="solaris__inner">
+      <div class="solaris__heading">
+        <hzt-section-title
+          headingId="solaris-section-title"
+          eyebrow="Uma solução Horizontec"
+          title="Conheça o Solaris."
+          description="Um aplicativo que ajuda você a preparar currículos personalizados e encontrar vagas de acordo com o que procura."
+        />
+        <img
+          class="solaris__logo"
+          src="/assets/solaris-logo.png"
+          alt="Solaris"
+          width="220"
+          height="74"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="solaris-panel">
+        <div class="solaris-panel__content">
+          <p class="solaris-panel__eyebrow">Seu próximo capítulo começa aqui</p>
+          <h3>Oportunidades que encontram o seu caminho.</h3>
+          <p class="solaris-panel__description">
+            Mostre o melhor da sua experiência com um currículo pensado para você. Depois, explore
+            vagas alinhadas às suas necessidades e objetivos.
+          </p>
+
+          <ul class="solaris-panel__features">
+            <li>
+              <span class="solaris-panel__check" aria-hidden="true">✓</span>
+              Currículos personalizados para cada oportunidade
+            </li>
+            <li>
+              <span class="solaris-panel__check" aria-hidden="true">✓</span>
+              Busca de vagas de acordo com o seu perfil
+            </li>
+            <li>
+              <span class="solaris-panel__check" aria-hidden="true">✓</span>
+              Uma jornada profissional feita para você
+            </li>
+          </ul>
+
+          <hzt-button
+            href="https://solaris.horizontecnology.com"
+            class="solaris-panel__cta"
+            variant="accent"
+            [external]="true"
+          >
+            Acessar o Solaris
+          </hzt-button>
+        </div>
+
+        <div class="solaris-panel__visual" aria-hidden="true">
+          <div class="solaris-panel__visual-sun"></div>
+          <div class="solaris-panel__visual-horizon"></div>
+          <div class="opportunity-card">
+            <div class="opportunity-card__top">
+              <span class="opportunity-card__icon">S</span>
+              <span class="opportunity-card__label">PRÉVIA ILUSTRATIVA</span>
+              <span class="opportunity-card__dots">•••</span>
+            </div>
+            <div class="opportunity-card__title">Vagas para o seu momento</div>
+            <div class="opportunity-card__item">
+              <span class="opportunity-card__company opportunity-card__company--one">N</span>
+              <span><strong>Analista de projetos</strong><small>Híbrido · Tempo integral</small></span>
+              <span class="opportunity-card__match">Compatível</span>
+            </div>
+            <div class="opportunity-card__item">
+              <span class="opportunity-card__company opportunity-card__company--two">C</span>
+              <span><strong>Assistente de operações</strong><small>Remoto · Tempo integral</small></span>
+              <span class="opportunity-card__match">Compatível</span>
+            </div>
+            <div class="opportunity-card__footer"><span></span> Seu perfil, novas possibilidades</div>
+          </div>
+          <div class="solaris-panel__floating-note">Um currículo que<br />conta a sua história</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <hzt-site-footer />
