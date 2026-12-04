@@ -1,0 +1,19 @@
+<a
+  class="ui-button"
+  [class.ui-button--accent]="variant === 'accent'"
+  [class.ui-button--surface]="variant === 'surface'"
+  [href]="href"
+  [attr.target]="external ? '_blank' : null"
+  [attr.rel]="external ? 'noopener noreferrer' : null"
+>
+  <span><ng-content /></span>
+  @if (external) {
+    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+      <path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  } @else {
+    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+      <path d="M3 8h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  }
+</a>

@@ -1,0 +1,10 @@
+:host {
+  display: block;
+  overflow: clip;
+  background: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+main {
+  display: block;
+}

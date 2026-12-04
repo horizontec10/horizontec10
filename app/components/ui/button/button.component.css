@@ -1,0 +1,61 @@
+:host {
+  display: inline-flex;
+}
+
+.ui-button {
+  display: inline-flex;
+  min-height: 3.25rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 0.8rem 1.15rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: var(--color-brand-blue);
+  color: var(--color-on-brand);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: transform 160ms ease, background-color 160ms ease, border-color 160ms ease;
+}
+
+.ui-button:hover {
+  transform: translateY(-1px);
+  background: var(--color-brand-blue-hover);
+  color: var(--color-on-brand);
+}
+
+.ui-button--accent {
+  background: var(--color-brand-orange);
+  color: var(--color-on-accent);
+}
+
+.ui-button--accent:hover {
+  background: var(--color-brand-orange-text);
+  color: var(--color-on-brand);
+}
+
+.ui-button--surface {
+  border-color: var(--color-border);
+  background: var(--color-background);
+  color: var(--color-brand-blue);
+}
+
+.ui-button--surface:hover {
+  border-color: var(--color-brand-blue);
+  background: var(--color-surface);
+  color: var(--color-brand-blue-hover);
+}
+
+.ui-button svg {
+  width: 1rem;
+  height: 1rem;
+  flex: 0 0 auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-button {
+    transition: none;
+  }
+}
